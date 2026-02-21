@@ -3,7 +3,7 @@ replicaCount: 2
 image:
   repository: registry.gitlab.com/orxanmetin2/app-repo
   pullPolicy: Always
-  tag: latest
+  tag: 1d44ca2f
 
 service:
   type: ClusterIP
